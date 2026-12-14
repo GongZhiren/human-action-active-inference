@@ -16,7 +16,7 @@ confident plan.**
 <table>
   <tr>
     <td align="center">
-      <a href="https://openreview.net/forum?id=FZXwkBH6s7"><strong>📄 Read the paper</strong></a><br>
+      <a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/10a1ee75ef88c3e728d4e99e789f6cbb-Abstract-Conference.html"><strong>📄 Read the paper</strong></a><br>
       <sub>ICLR 2026 · method &amp; results</sub>
     </td>
     <td align="center">
@@ -35,7 +35,7 @@ confident plan.**
 </table>
 
 [![Paper](https://img.shields.io/badge/OpenReview-FZXwkBH6s7-b31b1b.svg)](https://openreview.net/forum?id=FZXwkBH6s7)
-[![Venue](https://img.shields.io/badge/ICLR-2026-8a2be2.svg)](https://openreview.net/forum?id=FZXwkBH6s7)
+[![Venue](https://img.shields.io/badge/ICLR-2026-8a2be2.svg)](https://proceedings.iclr.cc/paper_files/paper/2026/hash/10a1ee75ef88c3e728d4e99e789f6cbb-Abstract-Conference.html)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![PyTorch 2.1+](https://img.shields.io/badge/PyTorch-2.1%2B-ee4c2c.svg)](https://pytorch.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
@@ -219,7 +219,7 @@ checkpoint roots resolve to the repository directory by default; override with t
   author    = {Gong, Zhiren and Yang, Chao and Ren, Wendi and Li, Shuang},
   booktitle = {The Fourteenth International Conference on Learning Representations (ICLR)},
   year      = {2026},
-  url       = {https://openreview.net/forum?id=FZXwkBH6s7}
+  url       = {https://proceedings.iclr.cc/paper_files/paper/2026/hash/10a1ee75ef88c3e728d4e99e789f6cbb-Abstract-Conference.html}
 }
 ```
 

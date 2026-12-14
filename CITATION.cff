@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Please cite this work when using the software."
+title: "Learning Human Habits with Rule-Guided Active Inference"
+type: software
+repository-code: "https://github.com/GongZhiren/human-action-active-inference"
+url: "https://gongzhiren.github.io/ActiveInference-website/"
+authors:
+  - family-names: Gong
+    given-names: Zhiren
+  - family-names: Yang
+    given-names: Chao
+  - family-names: Ren
+    given-names: Wendi
+  - family-names: Li
+    given-names: Shuang
+preferred-citation:
+  type: conference-paper
+  title: "Learning Human Habits with Rule-Guided Active Inference"
+  authors:
+    - family-names: Gong
+      given-names: Zhiren
+    - family-names: Yang
+      given-names: Chao
+    - family-names: Ren
+      given-names: Wendi
+    - family-names: Li
+      given-names: Shuang
+  year: 2026
+  collection-title: "The Fourteenth International Conference on Learning Representations"
+  url: "https://proceedings.iclr.cc/paper_files/paper/2026/hash/10a1ee75ef88c3e728d4e99e789f6cbb-Abstract-Conference.html"
