@@ -1,59 +1,46 @@
-<div align="center">
-
-# Learning Human Habits with Rule-Guided Active Inference
-
-### A library of latent-grounded symbolic rules, learned jointly with a generative world model through a biologically inspired wake–sleep loop
-
-**RGAI turns deliberate active-inference planning into cheap, reusable habits:
-familiar contexts fire a rule and act instantly, novel contexts fall back on full
-expected-free-energy planning — so decisions get faster without ever overriding a
-confident plan.**
-
 <p align="center">
-  <a href="https://gongzhiren.github.io/personal-website/"><strong>Zhiren Gong</strong></a>, Chao Yang, Wendi Ren, Shuang Li
+  <a name="learning-human-habits-with-rule-guided-active-inference"></a>
+  <a href="https://gongzhiren.github.io/ActiveInference-website/"><img src="assets/banner.png" width="100%" alt="Learning Human Habits with Rule-Guided Active Inference project page"></a>
 </p>
 
+<h2 align="center">Learning Human Habits with Rule-Guided Active Inference</h2>
+
+<p align="center">
+  RGAI learns symbolic rules alongside a generative world model through a wake–sleep loop.<br>
+  <strong>Familiar contexts</strong> trigger learned habits. <strong>New contexts</strong> call for planning.
+</p>
+
+<p align="center">
+  <a href="https://gongzhiren.github.io/personal-website/"><strong>Zhiren&nbsp;Gong</strong></a> · Chao&nbsp;Yang · Wendi&nbsp;Ren · Shuang&nbsp;Li
+</p>
+
+<div align="center">
 <table>
   <tr>
-    <td align="center">
-      <a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/10a1ee75ef88c3e728d4e99e789f6cbb-Abstract-Conference.html"><strong>📄 Read the paper</strong></a><br>
-      <sub>ICLR 2026 · method &amp; results</sub>
+    <td align="center" width="230">
+      <a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/10a1ee75ef88c3e728d4e99e789f6cbb-Abstract-Conference.html"><strong>📄 Paper</strong></a><br>
+      <sub>ICLR 2026</sub>
     </td>
-    <td align="center">
-      <a href="https://gongzhiren.github.io/ActiveInference-website/"><strong>🌐 Explore the project</strong></a><br>
-      <sub>Visual story and highlights</sub>
+    <td align="center" width="230">
+      <a href="https://gongzhiren.github.io/ActiveInference-website/"><strong>🌐 Project</strong></a><br>
+      <sub>Highlights</sub>
     </td>
-    <td align="center">
-      <a href="#training"><strong>⚡ Quick start</strong></a><br>
-      <sub>Train one dataset in a line</sub>
-    </td>
-    <td align="center">
-      <a href="#datasets"><strong>🧩 Get the data</strong></a><br>
-      <sub>Four domains, one pipeline</sub>
+    <td align="center" width="230">
+      <a href="#training"><strong>⚡ Train</strong></a><br>
+      <sub>4 domains</sub>
     </td>
   </tr>
 </table>
 
-[![Paper](https://img.shields.io/badge/OpenReview-FZXwkBH6s7-b31b1b.svg)](https://openreview.net/forum?id=FZXwkBH6s7)
-[![Venue](https://img.shields.io/badge/ICLR-2026-8a2be2.svg)](https://proceedings.iclr.cc/paper_files/paper/2026/hash/10a1ee75ef88c3e728d4e99e789f6cbb-Abstract-Conference.html)
-[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
-[![PyTorch 2.1+](https://img.shields.io/badge/PyTorch-2.1%2B-ee4c2c.svg)](https://pytorch.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Paper](https://img.shields.io/badge/OpenReview-Forum-536179.svg?style=flat-square)](https://openreview.net/forum?id=FZXwkBH6s7)
+[![Venue](https://img.shields.io/badge/ICLR-2026-8a2be2.svg?style=flat-square)](https://proceedings.iclr.cc/paper_files/paper/2026/hash/10a1ee75ef88c3e728d4e99e789f6cbb-Abstract-Conference.html)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg?style=flat-square)](https://www.python.org/)
+[![PyTorch 2.1+](https://img.shields.io/badge/PyTorch-2.1%2B-ee4c2c.svg?style=flat-square)](https://pytorch.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-078579.svg?style=flat-square)](LICENSE)
 
-[Overview](#overview) · [Highlights](#highlights) · [Install](#installation) · [Datasets](#datasets) · [Training](#training) · [Evaluation](#evaluation--analysis) · [Citation](#citation)
+[**Overview**](#overview) · [**Highlights**](#highlights) · [**Install**](#installation) · [**Datasets**](#datasets) · [**Evaluation**](#evaluation--analysis) · [**Config**](#configuration) · [**Citation**](#citation)
 
 </div>
-
-<p align="center">
-  <img src="assets/overview.png" alt="Rule-Guided Active Inference: generative world model, habitual rule construction and activation, and the wake-sleep free-energy loop" width="100%">
-</p>
-
-<p align="center"><em>A split latent world model, a habitual rule library, and a wake–sleep loop that grows, reinforces, and prunes rules — fusing planning and habit under one free-energy objective.</em></p>
-
-## News
-
-- **2026 — ICLR release.** Official RGAI implementation: the full wake–sleep trainer,
-  four data-domain pipelines, and the ablation / sensitivity / trade-off analysis scripts.
 
 ## Overview
 
@@ -71,6 +58,12 @@ recurring stimulus→action habits. At decision time:
 
 Rules are discovered, reinforced, and pruned online through a wake–sleep loop, so the
 agent continually distills its own deliberate behavior into cheap habits.
+
+<p align="center">
+  <img src="assets/overview.png" alt="Rule-Guided Active Inference: generative world model, habitual rule construction and activation, and the wake-sleep free-energy loop" width="100%">
+</p>
+
+<p align="center"><em>A split latent world model, a habitual rule library, and a wake–sleep loop that grows, reinforces, and prunes rules — fusing planning and habit under one free-energy objective.</em></p>
 
 ```
 Z_t = (S_t, m_t)          latent split: continuous world state S_t + discrete mental state m_t
@@ -164,6 +157,8 @@ action definitions, and windowing at the top of the file.
 
 ## Training
 
+After [installation](#installation) and [data preparation](#datasets), run the command for your dataset from the repository root.
+
 ```bash
 # one dataset / one seed
 python scripts/run.py --dataset car     --seed 0
@@ -210,6 +205,11 @@ free-energy weights `η, γ`, planning horizon / beam width, the rule-kernel ban
 and thresholds `τ_r, δ_F, δ_sup, δ_conf`, and the fusion cap `fusion_alpha`. Data and
 checkpoint roots resolve to the repository directory by default; override with the
 `RGAI_ROOT` environment variable.
+
+## News
+
+- **2026 — ICLR release.** Official RGAI implementation: the full wake–sleep trainer,
+  four data-domain pipelines, and the ablation / sensitivity / trade-off analysis scripts.
 
 ## Citation
 
