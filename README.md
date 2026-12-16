@@ -1,5 +1,6 @@
 <p align="center">
   <a name="learning-human-habits-with-rule-guided-active-inference"></a>
+  <a name="a-library-of-latent-grounded-symbolic-rules-learned-jointly-with-a-generative-world-model-through-a-biologically-inspired-wakesleep-loop"></a>
   <a href="https://gongzhiren.github.io/ActiveInference-website/"><img src="assets/banner.png" width="100%" alt="Learning Human Habits with Rule-Guided Active Inference project page"></a>
 </p>
 
@@ -27,7 +28,7 @@
     </td>
     <td align="center" width="230">
       <a href="#training"><strong>⚡ Train</strong></a><br>
-      <sub>4 domains</sub>
+      <sub><a href="#datasets">4 domains</a></sub>
     </td>
   </tr>
 </table>
@@ -56,8 +57,9 @@ recurring stimulus→action habits. At decision time:
 - **Familiar context** → a rule fires and triggers an action *instantly*, bypassing planning.
 - **Novel context** → no rule matches, and the agent falls back on full EFE planning.
 
-Rules are discovered, reinforced, and pruned online through a wake–sleep loop, so the
-agent continually distills its own deliberate behavior into cheap habits.
+Rules are discovered, reinforced, and pruned online through a biologically inspired wake–sleep
+loop. The agent learns the rules and its generative world model together, turning
+repeated planning decisions into reusable habits.
 
 <p align="center">
   <img src="assets/overview.png" alt="Rule-Guided Active Inference: generative world model, habitual rule construction and activation, and the wake-sleep free-energy loop" width="100%">
